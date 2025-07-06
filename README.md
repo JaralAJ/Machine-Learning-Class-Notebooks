@@ -1,6 +1,6 @@
-# Machine Learning Projects
+# Machine Learning & Data Science Projects
 
-This repository contains a collection of the machine learning projects I have completed in Highschool covering diverse datasets and problem types. The projects demonstrate skills in data preprocessing, model training, evaluation, and visualization across classification, regression, and natural language processing tasks.
+This repository contains a collection of machine learning and data science projects I completed in High School, covering diverse datasets and problem types. The projects demonstrate skills in data preprocessing, model training, evaluation, and visualization across classification, regression, and natural language processing tasks.
 
 ## Projects Overview
 
