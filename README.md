@@ -18,4 +18,4 @@ This repository contains a collection of machine learning and data science proje
 - Jupyter Notebooks / Google Colab
 - Machine Learning Models: Random Forest, XGBoost, Logistic Regression, Linear Regression
 
-### Thank you for visiting my repository!
+### Thank you for visiting my first repository!
